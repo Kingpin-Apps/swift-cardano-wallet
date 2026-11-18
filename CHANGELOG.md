@@ -1,3 +1,9 @@
+## 2.0.11 (2026-11-18)
+
+### Fix
+
+- require swift-cardano-chain 0.17.1 and txvalidator 0.6.5
+
 ## 2.0.10 (2026-11-08)
 
 ## 2.0.9 (2026-11-08)
