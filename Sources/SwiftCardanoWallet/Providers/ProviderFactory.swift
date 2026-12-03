@@ -16,8 +16,25 @@ public enum ProviderFactory {
         case .blockfrost(let projectId, let network):
             return try await BlockFrostChainContext(
                 projectId: projectId,
-                network: network
+                network: network,
+                environmentVariable: "BLOCKFROST_PROJECT_ID"
             )
+
+        case .blockfrostCompatible(let basePath, let projectId, let network):
+            return try await BlockFrostChainContext(
+                projectId: projectId,
+                network: network,
+                basePath: basePath
+            )
+
+        case .demeter(let apiKey, let network):
+            return try await DemeterChainContext(apiKey: apiKey, network: network)
+
+        case .iagonInsight(let apiKey, let network):
+            return try await IagonInsightChainContext(apiKey: apiKey, network: network)
+
+        case .nexus(let apiKey, let network):
+            return try await NexusChainContext(apiKey: apiKey, network: network)
 
         case .koios(let network, let apiKey):
             return try await KoiosChainContext(

@@ -37,7 +37,7 @@ The factory table:
 let wallet = try await Wallet.mnemonic(
     phrase: "abandon abandon abandon … about",
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…"),
+    provider: .koios(network: .mainnet),
     passphrase: "",                 // optional BIP-39 passphrase
     accountIndex: 0,                // CIP-1852 account
     gapLimit: 20                    // BIP-44 standard
@@ -55,7 +55,7 @@ let (wallet, phrase) = try await Wallet.generateMnemonic(
     wordCount: 24,                  // 12 / 15 / 18 / 21 / 24 (default 24)
     language: .english,             // any BIP-39 wordlist swift-cardano-core supports
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 // Display or persist `phrase` before the tuple goes out of scope — once it's gone,
 // the keys are unrecoverable.
@@ -80,7 +80,7 @@ let wallet = try await Wallet.encrypted(
     blob: restoredBlob,
     passphrase: userPassphrase,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 // wallet.kind == .mnemonic — encryption is a key-management concern, not a runtime one.
 ```
@@ -112,7 +112,7 @@ For a one-shot **generate-and-encrypt** flow:
 let (wallet, phrase, blob) = try await Wallet.generateEncrypted(
     passphrase: userPassphrase,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 try await store.save(blob, id: "primary")
 // Show `phrase` once for offline backup, then drop it from memory.
@@ -141,7 +141,7 @@ convention):
 let (wallet, paymentSkeyURL, stakeSkeyURL) = try await Wallet.generateTextEnvelope(
     writeTo: keyDirectory,
     network: .preprod,
-    provider: .blockfrost(projectId: "preprod_…")
+    provider: .koios(network: .preprod)
 )
 ```
 
@@ -211,7 +211,7 @@ let policy = try MultisigPolicy.nOfM(
 )
 let wallet = try await Wallet.multisig(
     policy: policy,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 
 // Build via the concrete actor — multisig flows aren't on the enum.
@@ -253,7 +253,7 @@ let wallet = try await Wallet.hardware(
     payment: payment,
     stake: stake,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…"),
+    provider: .koios(network: .mainnet),
     hwcli: try await CardanoHWCLI(configuration: .init(cardano: .init()))
 )
 

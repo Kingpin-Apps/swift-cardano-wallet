@@ -17,6 +17,22 @@ struct ProviderConfigTests {
         #expect(ProviderConfig.koios(network: .preprod, apiKey: nil).network == .preprod)
     }
 
+    @Test func blockfrostCompatibleProvidersExposeTheirNetwork() {
+        #expect(ProviderConfig.blockfrostCompatible(basePath: "http://localhost:3000", network: .preview).network == .preview)
+        #expect(ProviderConfig.demeter(apiKey: "k", network: .preprod).network == .preprod)
+        #expect(ProviderConfig.iagonInsight(apiKey: "k", network: .mainnet).network == .mainnet)
+        #expect(ProviderConfig.nexus(apiKey: "k", network: .preview).network == .preview)
+    }
+
+    @Test func namedProvidersNeedAKey() async {
+        await #expect(throws: (any Error).self) {
+            _ = try await ProviderFactory.make(.demeter(apiKey: "", network: .preview))
+        }
+        await #expect(throws: (any Error).self) {
+            _ = try await ProviderFactory.make(.iagonInsight(apiKey: "k", network: .preview))
+        }
+    }
+
     @Test func offlineExposesItsNetwork() {
         #expect(ProviderConfig.offline(filePath: "/tmp/x", network: .preview).network == .preview)
     }

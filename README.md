@@ -10,7 +10,7 @@ import SwiftCardanoWallet
 let wallet = try await Wallet.mnemonic(
     phrase: "abandon abandon abandon … about",
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet…")
+    provider: .koios(network: .mainnet)
 )
 let txid = try await wallet.send(lovelace: 5_000_000, to: address)
 ```
@@ -39,7 +39,8 @@ For richer flows, extract the concrete actor via `wallet.mnemonicWallet`,
   (**both** native-script and Plutus V1/V2/V3 policies, with CIP-25 v1 + v2 NFTs),
   Conway-era governance (DRep registration, vote delegation, voting). Auto coin
   selection, auto signing, auto submit, auto collateral selection for Plutus mints.
-- **Five chain providers** — Blockfrost, Koios, Ogmios, Kupo, Offline. Pluggable via
+- **Chain providers** — Koios, Demeter, Iagon Insight, Nexus, any Blockfrost-compatible
+  server, Blockfrost (closing 2027-01-31), Offline, or your own context. Pluggable via
   `ProviderConfig`.
 - **CIP support** — CIP-1852 (HD), CIP-8 (message signing), CIP-14 (asset
   fingerprints), CIP-25 v1 + v2 (NFT metadata; v2 supports byte-keyed asset names for
@@ -82,7 +83,7 @@ use the matching `generate(...)` factory:
 // unrecoverable.
 let (wallet, phrase) = try await Wallet.generateMnemonic(
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 
 // Generate + encrypt in one round-trip. The blob is the at-rest form; persist it via
@@ -90,7 +91,7 @@ let (wallet, phrase) = try await Wallet.generateMnemonic(
 let (wallet, phrase, blob) = try await Wallet.generateEncrypted(
     passphrase: userPassphrase,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 try await keyStore.save(blob, id: "primary")
 
@@ -98,7 +99,7 @@ try await keyStore.save(blob, id: "primary")
 let (wallet, paymentSkeyURL, stakeSkeyURL) = try await Wallet.generateTextEnvelope(
     writeTo: keyDirectory,
     network: .preprod,
-    provider: .blockfrost(projectId: "preprod_…")
+    provider: .koios(network: .preprod)
 )
 ```
 
@@ -124,7 +125,7 @@ import SwiftCardanoWallet
 let wallet = try await Wallet.mnemonic(
     phrase: phrase,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet…")
+    provider: .koios(network: .mainnet)
 )
 let txId = try await wallet.send(lovelace: 5_000_000, to: try Address.fromBech32("addr1…"))
 ```

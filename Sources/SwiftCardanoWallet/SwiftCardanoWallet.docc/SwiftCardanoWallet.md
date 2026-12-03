@@ -18,7 +18,7 @@ import SwiftCardanoWallet
 let wallet = try await Wallet.mnemonic(
     phrase: "abandon abandon abandon … about",
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet…")
+    provider: .koios(network: .mainnet)
 )
 let balance = try await wallet.balance()
 let txId    = try await wallet.send(lovelace: 5_000_000, to: address)

@@ -16,7 +16,7 @@ import SwiftCardanoWallet
 let wallet = try await Wallet.mnemonic(
     phrase: "abandon abandon abandon … about",
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 let txId = try await wallet.send(
     lovelace: 5_000_000,
@@ -43,7 +43,7 @@ should show the fee to the user first), break the call apart:
 let wallet = try await Wallet.mnemonic(
     phrase: phrase,                                     // 12 / 15 / 18 / 21 / 24 word BIP-39
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…"),
+    provider: .koios(network: .mainnet),
     accountIndex: 0,                                    // CIP-1852 account index
     gapLimit: 20                                        // BIP-44 standard
 )
@@ -118,9 +118,11 @@ let txId = try await wallet.send(lovelace: 5_000_000, to: dest)
 
 | Network | Provider examples |
 |---|---|
-| `.mainnet` | `.blockfrost(projectId: "mainnet…")`, `.koios(network: .mainnet)` |
-| `.preprod` | `.blockfrost(projectId: "preprod…")`, `.koios(network: .preprod)` |
-| `.preview` | `.blockfrost(projectId: "preview…")`, `.koios(network: .preview)` |
+| `.mainnet` | `.koios(network: .mainnet)`, `.demeter(network: .mainnet)`, `.iagonInsight(network: .mainnet)`, `.nexus(network: .mainnet)` |
+| `.preprod` | `.koios(network: .preprod)`, `.demeter(network: .preprod)`, `.iagonInsight(network: .preprod)`, `.nexus(network: .preprod)` |
+| `.preview` | `.koios(network: .preview)`, `.demeter(network: .preview)`, `.nexus(network: .preview)` (Iagon Insight has no preview) |
+
+Blockfrost.io is shutting down (preview 2026-12-15, preprod 2026-12-30, mainnet 2027-01-31), so `.blockfrost` is no longer listed. `.blockfrostCompatible(basePath:)` points at any other Blockfrost-compatible server.
 
 For unit tests against a stub backend, use `provider: .custom(make: { ... })` and supply
 your own ``SwiftCardanoChain/ChainContext`` implementation — see
@@ -173,7 +175,7 @@ let wallet = try await Wallet.encrypted(
     blob: blob,
     passphrase: userPassphrase,
     network: .mainnet,
-    provider: .blockfrost(projectId: "mainnet_…")
+    provider: .koios(network: .mainnet)
 )
 // `wallet.kind == .mnemonic` — encryption is a key-management concern, not a runtime one.
 ```
