@@ -1,5 +1,5 @@
 {
-  "originHash" : "3f0fa2c67c8196b19fac8aa6458e4da4e7e623ee3a05789adf7e43dcc9388a9a",
+  "originHash" : "ebb2a253caff6b5118c2e4feda7b04fdc03ca4b21f2cb026c5783bd447508e4f",
   "pins" : [
     {
       "identity" : "base32",
@@ -240,8 +240,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cose.git",
       "state" : {
-        "revision" : "a1b4f0111df280fe09fa016c5fc0ae07ebb4752b",
-        "version" : "3.0.0"
+        "revision" : "318430c199f7adba39379e0d0812779b444e744b",
+        "version" : "3.0.1"
       }
     },
     {
