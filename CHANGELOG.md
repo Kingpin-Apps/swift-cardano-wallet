@@ -1,3 +1,13 @@
+## 2.1.0 (2026-12-09)
+
+### Feat
+
+- add Demeter, Iagon Insight, Nexus and Blockfrost-compatible providers
+
+### Fix
+
+- require swift-cardano-chain 0.19.1
+
 ## 2.0.11 (2026-11-18)
 
 ### Fix
