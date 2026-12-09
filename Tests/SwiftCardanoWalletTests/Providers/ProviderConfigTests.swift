@@ -29,7 +29,7 @@ struct ProviderConfigTests {
             _ = try await ProviderFactory.make(.demeter(apiKey: "", network: .preview))
         }
         await #expect(throws: (any Error).self) {
-            _ = try await ProviderFactory.make(.iagonInsight(apiKey: "k", network: .preview))
+            _ = try await ProviderFactory.make(.iagonInsight(apiKey: "", network: .preprod))
         }
     }
 
