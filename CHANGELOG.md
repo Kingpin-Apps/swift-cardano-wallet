@@ -1,3 +1,9 @@
+## 2.1.1 (2026-12-23)
+
+### Fix
+
+- require swift-cardano-chain 0.19.3 and swift-cardano-utils 0.5.13
+
 ## 2.1.0 (2026-12-09)
 
 ### Feat
