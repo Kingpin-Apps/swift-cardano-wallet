@@ -1,5 +1,5 @@
 {
-  "originHash" : "4aa1a54c473082d5896f08705a340c3b1b314e15ae4fbae580f932fdaaab3c47",
+  "originHash" : "67f36ac5feb824fa0f3765fa216bd2666ed8463c479ceea1326758f611a9f940",
   "pins" : [
     {
       "identity" : "base32",
@@ -132,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-blockfrost-api.git",
       "state" : {
-        "revision" : "d29b9c0bf69a36f57519cec18aad82533d54e12b",
-        "version" : "0.4.0"
+        "revision" : "8d34cb627c7c5a3c47a51bd4c75e17a3287e784e",
+        "version" : "0.5.0"
       }
     },
     {
@@ -141,8 +141,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-blst.git",
       "state" : {
-        "revision" : "54b95292ed7e1bf38d7ae307f403bd3f23c1f6f7",
-        "version" : "0.1.9"
+        "revision" : "830a38843834275e4201bcec19294acfb7af551f",
+        "version" : "0.1.11"
       }
     },
     {
@@ -150,8 +150,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-chain.git",
       "state" : {
-        "revision" : "974ec59991f050b1409386df595a3a40c4e9b2e8",
-        "version" : "0.19.3"
+        "revision" : "447c50576297c1c61a4cd159c1745dc1c5811c2d",
+        "version" : "0.20.1"
       }
     },
     {
@@ -159,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-cips.git",
       "state" : {
-        "revision" : "49cddb0f9829eae3c831e93ab6e72c6753eb3e52",
-        "version" : "0.5.2"
+        "revision" : "dbd68824137337d7968917950d4ce368233c2f5e",
+        "version" : "0.6.0"
       }
     },
     {
@@ -168,8 +168,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-core.git",
       "state" : {
-        "revision" : "24c38497fd5bb22508e4093cac714f35e54be9d7",
-        "version" : "0.11.2"
+        "revision" : "6262a7cc44dcb74575a426abe44b5c0e157cb42b",
+        "version" : "0.12.1"
       }
     },
     {
@@ -177,8 +177,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-network.git",
       "state" : {
-        "revision" : "2f6479aa8f21eb747508094b3b96cacffd5e80b8",
-        "version" : "1.3.2"
+        "revision" : "5aab90113e4ced67454228a5cfdedfd68386d74d",
+        "version" : "2.0.0"
       }
     },
     {
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-txbuilder.git",
       "state" : {
-        "revision" : "ad70db8305c1da86d2a8f7d13cb16293b8262977",
-        "version" : "2.0.7"
+        "revision" : "befda2254f71f9a9b206d96f493108efc96ba55a",
+        "version" : "2.0.8"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-txvalidator.git",
       "state" : {
-        "revision" : "126a94371389f0b463f6329711fc56b44b3e4b4c",
-        "version" : "0.6.5"
+        "revision" : "8ee6fca6b64faa1d32ddb8bdd68d79e5bc76f3e2",
+        "version" : "0.7.2"
       }
     },
     {
@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-uplc.git",
       "state" : {
-        "revision" : "935e0397b9626dd1957b178dd77e93c1292a9d4c",
-        "version" : "0.8.4"
+        "revision" : "93bd0373cd20df3ec7f0eb17c9b8a9ff62034273",
+        "version" : "0.10.0"
       }
     },
     {
@@ -240,8 +240,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cose.git",
       "state" : {
-        "revision" : "318430c199f7adba39379e0d0812779b444e744b",
-        "version" : "3.0.1"
+        "revision" : "d793857743ed2a62f27ea0d77fd9a1712d3c013f",
+        "version" : "3.0.2"
       }
     },
     {
@@ -258,8 +258,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-curve448.git",
       "state" : {
-        "revision" : "2d254889be574b9041f3f3bf06e37af1be0e36d2",
-        "version" : "0.3.3"
+        "revision" : "da9a9f30407de8e14f5aa91fa2291c3aca277906",
+        "version" : "0.3.4"
       }
     },
     {
@@ -276,8 +276,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-goldilocks.git",
       "state" : {
-        "revision" : "44a49050ca59c32d974af84d5828b70cea596e3f",
-        "version" : "0.1.1"
+        "revision" : "f54673cb221d0254b61f8097ae0d53fdb66031c5",
+        "version" : "0.2.0"
       }
     },
     {
@@ -285,8 +285,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-handles-api.git",
       "state" : {
-        "revision" : "6788da90cc13f44af5682b704885abec498b7dde",
-        "version" : "0.1.2"
+        "revision" : "4e04ca4ceee35f558ae82289392b1a1afd55920e",
+        "version" : "0.1.3"
       }
     },
     {
@@ -312,8 +312,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-iagon-insight-api.git",
       "state" : {
-        "revision" : "312e6a55604d4e7b7d52f960b7f23c6347a51138",
-        "version" : "0.3.0"
+        "revision" : "070b8e7e190de51228414dc7412bbcb171acf4cf",
+        "version" : "0.4.0"
       }
     },
     {
@@ -321,8 +321,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-jsonld.git",
       "state" : {
-        "revision" : "c99a7498492ba8f9c2f8440b293608cb38408206",
-        "version" : "0.1.5"
+        "revision" : "9179542623e433c10612e4623d93629a6b2e28cd",
+        "version" : "0.2.0"
       }
     },
     {
@@ -339,8 +339,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-koios.git",
       "state" : {
-        "revision" : "575eed85ac0b22084bdce732c2d750446b68f30a",
-        "version" : "0.3.0"
+        "revision" : "e3ca8de9d3501f3d29020bbf5ffd9153f1dd8ed0",
+        "version" : "0.4.0"
       }
     },
     {
@@ -348,8 +348,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-kupo.git",
       "state" : {
-        "revision" : "04a9d3db39d97d43e2819a96f10e0f2880474277",
-        "version" : "0.2.1"
+        "revision" : "6936e790d710b4489c60801c12d2f6e17b31bbbd",
+        "version" : "0.3.0"
       }
     },
     {
@@ -393,8 +393,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-nexus-api.git",
       "state" : {
-        "revision" : "5759bd7c0431182ca728716537bb042925689bed",
-        "version" : "0.1.2"
+        "revision" : "29d8ab504f438f802e74419e49439f6cfe725499",
+        "version" : "0.1.3"
       }
     },
     {
@@ -456,8 +456,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-ogmios.git",
       "state" : {
-        "revision" : "f4539c671b763eb76a32156692d2a3193bd5b25d",
-        "version" : "0.4.3"
+        "revision" : "19a1d90156953483f8f696cbff31363bd1bbe1b5",
+        "version" : "0.5.0"
       }
     },
     {
@@ -501,8 +501,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-rdf-canonize.git",
       "state" : {
-        "revision" : "9b25ad1a2449b9df243cff8908d164aa5f07a867",
-        "version" : "0.2.3"
+        "revision" : "3b39030c5fc3be968a7feda1f0098cb13d05f77c",
+        "version" : "0.3.0"
       }
     },
     {
@@ -537,8 +537,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-utxorpc.git",
       "state" : {
-        "revision" : "6b71fbe932ef36a9c29592e611928b8110028e13",
-        "version" : "0.1.1"
+        "revision" : "2871591bde59caf4f924ab6e4c6058e00f93f7ad",
+        "version" : "0.1.2"
       }
     },
     {
@@ -546,8 +546,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-yaci-api.git",
       "state" : {
-        "revision" : "f804ac39683eafb625f7a666ae3eab83ed1c942e",
-        "version" : "0.2.0"
+        "revision" : "3ca70861544959c2ea31766cdc9b0062f30ccc06",
+        "version" : "0.3.0"
       }
     },
     {
