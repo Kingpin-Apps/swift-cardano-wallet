@@ -1,3 +1,9 @@
+## 2.1.3 (2026-12-31)
+
+### Fix
+
+- **deps**: require swift-cardano-chain 0.20.2 and resolve the latest packages
+
 ## 2.1.2 (2026-12-30)
 
 ## 2.1.1 (2026-12-23)
