@@ -28,13 +28,13 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/apple/swift-crypto.git", from: "4.5.0"),
         .package(url: "https://github.com/Kingpin-Apps/swift-cardano-core.git", from: "0.12.1"),
-        .package(url: "https://github.com/Kingpin-Apps/swift-cardano-chain.git", from: "0.20.1"),
+        .package(url: "https://github.com/Kingpin-Apps/swift-cardano-chain.git", from: "0.20.2"),
         .package(url: "https://github.com/Kingpin-Apps/swift-cardano-txbuilder.git", from: "2.0.8"),
         .package(url: "https://github.com/Kingpin-Apps/swift-cardano-txvalidator.git", from: "0.7.2"),
-        .package(url: "https://github.com/Kingpin-Apps/swift-cardano-utils.git", from: "0.6.0"),
+        .package(url: "https://github.com/Kingpin-Apps/swift-cardano-utils.git", from: "0.6.1"),
         .package(url: "https://github.com/Kingpin-Apps/swift-cardano-cips.git", from: "0.6.0"),
         .package(url: "https://github.com/Kingpin-Apps/swift-handles-api.git", from: "0.1.3"),
-        .package(url: "https://github.com/Kingpin-Apps/swift-mnemonic.git", from: "0.2.7"),
+        .package(url: "https://github.com/Kingpin-Apps/swift-mnemonic.git", from: "0.3.0"),
         // SQLite backend for SQLiteUTxOStore. Only linked when the `SQLite` package trait is enabled.
         .package(url: "https://github.com/stephencelis/SQLite.swift.git", from: "0.15.3"),
         .package(url: "https://github.com/attaswift/BigInt.git", "5.7.0"..<"7.0.0"),
