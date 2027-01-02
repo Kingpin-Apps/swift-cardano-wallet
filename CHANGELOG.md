@@ -1,3 +1,9 @@
+## 2.1.4 (2027-01-01)
+
+### Fix
+
+- **deps**: require swift-cardano-core 0.13.1, swift-cardano-utils 0.6.3, swift-cardano-cips 0.6.1, swift-cardano-chain 0.20.3, swift-cardano-txvalidator 0.7.3 and swift-cardano-txbuilder 2.0.9
+
 ## 2.1.3 (2026-12-31)
 
 ### Fix
@@ -7,10 +13,6 @@
 ## 2.1.2 (2026-12-30)
 
 ## 2.1.1 (2026-12-23)
-
-### Fix
-
-- require swift-cardano-chain 0.19.3 and swift-cardano-utils 0.5.13
 
 ## 2.1.0 (2026-12-09)
 
