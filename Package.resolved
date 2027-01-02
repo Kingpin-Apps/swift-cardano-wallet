@@ -1,5 +1,5 @@
 {
-  "originHash" : "fe4c7f929b34c6b34345a5e56914169dea4bf9f9be5296802229b19672dda88a",
+  "originHash" : "3daa884e0ad0e8b74b1aaac92a1cca4ecab188104dbf940d87f8a80f8c4af5f2",
   "pins" : [
     {
       "identity" : "base32",
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-chain.git",
       "state" : {
-        "revision" : "507aa890b9976215f3b5034371c37c41b0f1bc53",
-        "version" : "0.20.2"
+        "revision" : "16a3d4755b507dda8eca2771886f76dd7a48f078",
+        "version" : "0.20.3"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-cips.git",
       "state" : {
-        "revision" : "dbd68824137337d7968917950d4ce368233c2f5e",
-        "version" : "0.6.0"
+        "revision" : "7367f1b885509699a9fee81b19a8349f4e03d4ff",
+        "version" : "0.6.1"
       }
     },
     {
@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-core.git",
       "state" : {
-        "revision" : "6262a7cc44dcb74575a426abe44b5c0e157cb42b",
-        "version" : "0.12.1"
+        "revision" : "039eac59d87e3652a54cc8483b45d0734b251903",
+        "version" : "0.13.1"
       }
     },
     {
@@ -213,8 +213,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-network.git",
       "state" : {
-        "revision" : "5aab90113e4ced67454228a5cfdedfd68386d74d",
-        "version" : "2.0.0"
+        "revision" : "b709c874abb5d1d390f0739848efbc91e555315a",
+        "version" : "2.0.1"
       }
     },
     {
@@ -222,8 +222,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-txbuilder.git",
       "state" : {
-        "revision" : "befda2254f71f9a9b206d96f493108efc96ba55a",
-        "version" : "2.0.8"
+        "revision" : "56db93493e9645eb5dcf64e7a306186772434bef",
+        "version" : "2.0.9"
       }
     },
     {
@@ -231,8 +231,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-txvalidator.git",
       "state" : {
-        "revision" : "8ee6fca6b64faa1d32ddb8bdd68d79e5bc76f3e2",
-        "version" : "0.7.2"
+        "revision" : "0520b9a316b961ae0a99c9f616d22898f48ea5f9",
+        "version" : "0.7.3"
       }
     },
     {
@@ -240,8 +240,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-uplc.git",
       "state" : {
-        "revision" : "93bd0373cd20df3ec7f0eb17c9b8a9ff62034273",
-        "version" : "0.10.0"
+        "revision" : "e2f241f22a856d1929a918493fd6a026e2d99cab",
+        "version" : "0.10.1"
       }
     },
     {
@@ -249,8 +249,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-cardano-utils.git",
       "state" : {
-        "revision" : "7719be175d426122c1667b76135fed507353bfee",
-        "version" : "0.6.1"
+        "revision" : "756c37bf56b348267db2ce13e52bd2dc198854e0",
+        "version" : "0.6.3"
       }
     },
     {
@@ -528,8 +528,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-ogmios.git",
       "state" : {
-        "revision" : "19a1d90156953483f8f696cbff31363bd1bbe1b5",
-        "version" : "0.5.0"
+        "revision" : "7a4cc1e7176b80f702cfe6abecbafff0a8c72898",
+        "version" : "0.5.1"
       }
     },
     {
@@ -589,7 +589,7 @@
     {
       "identity" : "swift-service-lifecycle",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-server/swift-service-lifecycle",
+      "location" : "https://github.com/swift-server/swift-service-lifecycle.git",
       "state" : {
         "revision" : "a18ee16b8039866fd919bdb4e8e906882d4ecc75",
         "version" : "2.13.0"
@@ -627,8 +627,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kingpin-Apps/swift-utxorpc.git",
       "state" : {
-        "revision" : "2871591bde59caf4f924ab6e4c6058e00f93f7ad",
-        "version" : "0.1.2"
+        "revision" : "ea798b3c34be96440f91dee1798ead8c3ac53013",
+        "version" : "0.1.3"
       }
     },
     {
